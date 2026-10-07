@@ -8,12 +8,6 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/b7c163e7-2885-4a12-9ba7-45fa9e74d82a">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/b7c163e7-2885-4a12-9ba7-45fa9e74d82a">
-  <img alt="Mi recorrido" src="https://github.com/user-attachments/assets/b7c163e7-2885-4a12-9ba7-45fa9e74d82a" width="100%">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/b9ce8853-3b33-4d3e-b667-2e52902ced55">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/b9ce8853-3b33-4d3e-b667-2e52902ced55">
   <img alt="Presentación" src="https://github.com/user-attachments/assets/b9ce8853-3b33-4d3e-b667-2e52902ced55" width="100%">
