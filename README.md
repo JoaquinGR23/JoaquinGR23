@@ -8,21 +8,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/b9ce8853-3b33-4d3e-b667-2e52902ced55">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/b9ce8853-3b33-4d3e-b667-2e52902ced55">
-  <img alt="Presentación" src="https://github.com/user-attachments/assets/b9ce8853-3b33-4d3e-b667-2e52902ced55" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/5e2d550a-5754-4120-ba57-75a328ad3bb5">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/5e2d550a-5754-4120-ba57-75a328ad3bb5">
+  <img alt="Tecnologías" src="https://github.com/user-attachments/assets/5e2d550a-5754-4120-ba57-75a328ad3bb5" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/01a8ea6f-b779-4cd2-9bd4-700fe838e316">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/01a8ea6f-b779-4cd2-9bd4-700fe838e316">
-  <img alt="Tecnologías" src="https://github.com/user-attachments/assets/01a8ea6f-b779-4cd2-9bd4-700fe838e316" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/8e0f07d5-bb2b-4c26-be85-a3b35eacc129">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/8e0f07d5-bb2b-4c26-be85-a3b35eacc129">
-  <img alt="Arquitectura" src="https://github.com/user-attachments/assets/8e0f07d5-bb2b-4c26-be85-a3b35eacc129" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/f774d995-2df5-43d6-98ab-bf2d899cb808">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/f774d995-2df5-43d6-98ab-bf2d899cb808">
+  <img alt="Arquitectura" src="https://github.com/user-attachments/assets/f774d995-2df5-43d6-98ab-bf2d899cb808" width="100%">
 </picture>
 </div>
 
