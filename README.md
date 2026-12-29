@@ -18,7 +18,17 @@
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/f774d995-2df5-43d6-98ab-bf2d899cb808">
   <img alt="Arquitectura" src="https://github.com/user-attachments/assets/f774d995-2df5-43d6-98ab-bf2d899cb808" width="100%">
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/70c120cd-7f05-42e9-80ec-c1ba57696732">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/70c120cd-7f05-42e9-80ec-c1ba57696732">
+  <img alt="Recorrido UNLP" src="https://github.com/user-attachments/assets/70c120cd-7f05-42e9-80ec-c1ba57696732" width="100%">
+</picture>
+
+
+
 </div>
+
 
 <!-- Materias -->
 <h2 align="center"> PRIMER AÑO </h2>
